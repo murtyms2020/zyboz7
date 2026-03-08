@@ -1,0 +1,267 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sat Mar  7 19:46:06 2026
+# Process ID         : 63651
+# Current directory  : /home/murtyms/vivadoprojects/zybohdmi_v2/zybohdmi.runs/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1_synth_1
+# Command line       : vivado -log zybo_hdmi_axi_interconnect_0_imp_auto_pc_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source zybo_hdmi_axi_interconnect_0_imp_auto_pc_1.tcl
+# Log file           : /home/murtyms/vivadoprojects/zybohdmi_v2/zybohdmi.runs/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1_synth_1/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1.vds
+# Journal file       : /home/murtyms/vivadoprojects/zybohdmi_v2/zybohdmi.runs/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1_synth_1/vivado.jou
+# Running On         : murtyms-Z270X-Gaming-7
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : Intel(R) Core(TM) i5-7500 CPU @ 3.40GHz
+# CPU Frequency      : 3600.001 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 16476 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 18624 MB
+# Available Virtual  : 12885 MB
+#-----------------------------------------------------------
+source zybo_hdmi_axi_interconnect_0_imp_auto_pc_1.tcl -notrace
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1487.113 ; gain = 5.961 ; free physical = 2761 ; free virtual = 11268
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: zybo_hdmi_axi_interconnect_0_imp_auto_pc_1
+Command: synth_design -top zybo_hdmi_axi_interconnect_0_imp_auto_pc_1 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 63778
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2134.539 ; gain = 423.703 ; free physical = 1157 ; free virtual = 9658
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'zybo_hdmi_axi_interconnect_0_imp_auto_pc_1' [/home/murtyms/vivadoprojects/zybohdmi_v2/zybohdmi.gen/sources_1/bd/zybo_hdmi/ip/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1/synth/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1.v:53]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_converter_v2_1_33_axi_protocol_converter' [/home/murtyms/vivadoprojects/zybohdmi_v2/zybohdmi.gen/sources_1/bd/zybo_hdmi/ipshared/27ae/hdl/axi_protocol_converter_v2_1_vl_rfs.v:5285]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_converter_v2_1_33_axi_protocol_converter' (0#1) [/home/murtyms/vivadoprojects/zybohdmi_v2/zybohdmi.gen/sources_1/bd/zybo_hdmi/ipshared/27ae/hdl/axi_protocol_converter_v2_1_vl_rfs.v:5285]
+INFO: [Synth 8-6155] done synthesizing module 'zybo_hdmi_axi_interconnect_0_imp_auto_pc_1' (0#1) [/home/murtyms/vivadoprojects/zybohdmi_v2/zybohdmi.gen/sources_1/bd/zybo_hdmi/ip/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1/synth/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1.v:53]
+WARNING: [Synth 8-7129] Port aclk in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port aresetn in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awlock[1] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awregion[3] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awregion[2] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awregion[1] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awregion[0] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[11] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[10] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[9] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[8] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[7] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[6] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[5] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[4] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[3] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[2] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[1] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[0] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arlock[1] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arregion[3] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arregion[2] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arregion[1] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arregion[0] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 2320.477 ; gain = 609.641 ; free physical = 794 ; free virtual = 9322
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2326.414 ; gain = 615.578 ; free physical = 794 ; free virtual = 9322
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2326.414 ; gain = 615.578 ; free physical = 794 ; free virtual = 9322
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2326.414 ; gain = 0.000 ; free physical = 794 ; free virtual = 9322
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+WARNING: [Designutils 20-1758] instance inst wraps a black box. Constraint reading is skipped for elaborated designs in this case. Skipping constraint file '/home/murtyms/vivadoprojects/zybohdmi_v2/zybohdmi.gen/sources_1/bd/zybo_hdmi/ip/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1_ooc.xdc'.
+Parsing XDC File [/home/murtyms/vivadoprojects/zybohdmi_v2/zybohdmi.runs/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/murtyms/vivadoprojects/zybohdmi_v2/zybohdmi.runs/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2398.078 ; gain = 0.000 ; free physical = 775 ; free virtual = 9306
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2398.078 ; gain = 0.000 ; free physical = 775 ; free virtual = 9306
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 2398.078 ; gain = 687.242 ; free physical = 898 ; free virtual = 9396
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 2406.082 ; gain = 695.246 ; free physical = 898 ; free virtual = 9396
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  /home/murtyms/vivadoprojects/zybohdmi_v2/zybohdmi.runs/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1_synth_1/dont_touch.xdc, line 9).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 2406.082 ; gain = 695.246 ; free physical = 898 ; free virtual = 9396
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 2406.082 ; gain = 695.246 ; free physical = 897 ; free virtual = 9395
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port aclk in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port aresetn in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awlock[1] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awregion[3] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awregion[2] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awregion[1] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awregion[0] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[11] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[10] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[9] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[8] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[7] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[6] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[5] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[4] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[3] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[2] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[1] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wid[0] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arlock[1] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arregion[3] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arregion[2] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arregion[1] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arregion[0] in module axi_protocol_converter_v2_1_33_axi_protocol_converter is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2406.082 ; gain = 695.246 ; free physical = 955 ; free virtual = 9442
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 2406.082 ; gain = 695.246 ; free physical = 1075 ; free virtual = 9534
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 2406.082 ; gain = 695.246 ; free physical = 1075 ; free virtual = 9534
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 2406.082 ; gain = 695.246 ; free physical = 1075 ; free virtual = 9534
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 2556.895 ; gain = 846.059 ; free physical = 950 ; free virtual = 9407
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 2556.895 ; gain = 846.059 ; free physical = 950 ; free virtual = 9407
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 2556.895 ; gain = 846.059 ; free physical = 950 ; free virtual = 9407
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 2556.895 ; gain = 846.059 ; free physical = 950 ; free virtual = 9407
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 2556.895 ; gain = 846.059 ; free physical = 950 ; free virtual = 9407
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 2556.895 ; gain = 846.059 ; free physical = 950 ; free virtual = 9407
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++-+-----+------+
+| |Cell |Count |
++-+-----+------+
++-+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 2556.895 ; gain = 846.059 ; free physical = 950 ; free virtual = 9407
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 25 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 2556.895 ; gain = 774.395 ; free physical = 950 ; free virtual = 9407
+Synthesis Optimization Complete : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 2556.902 ; gain = 846.059 ; free physical = 954 ; free virtual = 9411
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2556.902 ; gain = 0.000 ; free physical = 954 ; free virtual = 9411
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2556.902 ; gain = 0.000 ; free physical = 1079 ; free virtual = 9539
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 2efa833c
+INFO: [Common 17-83] Releasing license: Synthesis
+18 Infos, 50 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:35 ; elapsed = 00:00:34 . Memory (MB): peak = 2556.902 ; gain = 1056.914 ; free physical = 1078 ; free virtual = 9538
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1712.691; main = 1647.762; forked = 226.852
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3322.875; main = 2556.898; forked = 916.789
+INFO: [Common 17-1381] The checkpoint '/home/murtyms/vivadoprojects/zybohdmi_v2/zybohdmi.runs/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1_synth_1/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP zybo_hdmi_axi_interconnect_0_imp_auto_pc_1, cache-ID = d9eaae9212867e49
+INFO: [Common 17-1381] The checkpoint '/home/murtyms/vivadoprojects/zybohdmi_v2/zybohdmi.runs/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1_synth_1/zybo_hdmi_axi_interconnect_0_imp_auto_pc_1.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file zybo_hdmi_axi_interconnect_0_imp_auto_pc_1_utilization_synth.rpt -pb zybo_hdmi_axi_interconnect_0_imp_auto_pc_1_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Mar  7 19:46:54 2026...

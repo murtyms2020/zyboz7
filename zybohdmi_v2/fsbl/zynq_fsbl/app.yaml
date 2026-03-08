@@ -1,0 +1,4 @@
+domain_path: /home/murtyms/vivadoprojects/zybohdmi_v2/fsbl/zynq_fsbl/zynq_fsbl_bsp
+app_src_dir: /home/murtyms/Vivado/Vitis/2024.2/data/embeddedsw/lib/sw_apps/zynq_fsbl
+template: zynq_fsbl
+lang: c

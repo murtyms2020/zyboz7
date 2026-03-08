@@ -1,0 +1,6 @@
+vhdl xil_defaultlib  \
+"../../../bd/zybo_hdmi/ip/zybo_hdmi_axi_gpio_0_0/sim/zybo_hdmi_axi_gpio_0_0.vhd" \
+"../../../bd/zybo_hdmi/ip/zybo_hdmi_proc_sys_reset_0_0/sim/zybo_hdmi_proc_sys_reset_0_0.vhd" \
+
+# Do not sort compile order
+nosort
